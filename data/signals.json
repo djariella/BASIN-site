@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-25T00:00:00+00:00",
- "count": 319,
+ "generated": "2026-12-15T02:10:43+00:00",
+ "count": 386,
  "trends": [
   {
    "name": "Widening trust gap between the MDBA and Basin communities over the Basin Plan review",
@@ -7945,6 +7945,64 @@
    "tier": null
   },
   {
+   "id": 288,
+   "title": "Productivity Commission finds no change in national water reform ratings while the National Water Agreement awaits the states",
+   "summary": "The Commission's interim update of 6 July 2026 keeps its national ratings against the 2004 National Water Initiative the same as in 2024, with progress in some places and signs of reversal in others. It records that the Commonwealth has signed the new National Water Agreement and that it is with the states and territories to consider, and that farm bodies said the signed text was not public as at June 2026. The final report was due to the Government by 4 September 2026.",
+   "url": "https://www.pc.gov.au/inquiries-and-research/water-reform-2026/interim-assessment",
+   "published": "2026-07-06",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Action Priority",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Political"
+   ],
+   "relevance": "The National Water Initiative sits behind Basin entitlements, markets and planning, and its replacement carries one signature. Until the states decide, Basin reform runs on a 2004 agreement the Commission has asked governments to update since 2017.",
+   "regions": [],
+   "scope": "Australia",
+   "sectors": [
+    "First Nations Water and Land Enterprises",
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [],
+   "source": "Productivity Commission",
+   "source_domain": "pc.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 289,
+   "title": "Bureau of Meteorology spring outlook: drier than average for much of the south-east as El Niño strengthens",
+   "summary": "The Bureau's long-range forecast issued on 27 August 2026 has below-average spring rain likely across most of southern New South Wales, the ACT, Victoria and South Australia's southern agricultural areas. Day and night temperatures are very likely to be above average across most of the country. The Bureau expects El Niño to strengthen and persist through spring and summer, and notes higher fire risk in parts of every mainland state.",
+   "url": "https://www.bom.gov.au/news-and-media/the-bureau-issues-long-range-forecast-for-spring",
+   "published": "2026-08-27",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Action Priority",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Environmental"
+   ],
+   "relevance": "Below-average spring rain is likely across the southern Basin as El Niño builds. Allocation announcements, environmental watering plans and fire preparation for 2026-27 all rest on this outlook.",
+   "regions": [],
+   "scope": "Australia",
+   "sectors": [
+    "Dryland Grazing and Livestock",
+    "Government and Natural Resource Management",
+    "Irrigated Broadacre Cropping (Cotton and Rice)"
+   ],
+   "trends": [
+    "Intensifying climate-driven water scarcity outlook for the Basin"
+   ],
+   "source": "Bureau of Meteorology",
+   "source_domain": "bom.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
    "id": 293,
    "title": "Committee on Aboriginal and Torres Strait Islander Water Interests urges states and territories to sign the National Water Agreement",
    "summary": "The communiqué from the Committee's meeting in Gimuy (Cairns) on 15 to 17 July 2026 says it continues to advocate for states and territories to sign the new National Water Agreement. The department briefed members on the Inland Waters Target being developed under the National Agreement on Closing the Gap, and the Committee sits on that working group. It will also prepare a submission to the Water Act review discussion paper.",
@@ -7999,6 +8057,36 @@
    "trends": [],
    "source": "Department of Agriculture, Fisheries and Forestry, including ABARES",
    "source_domain": "agriculture.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 295,
+   "title": "Australian wine export volume falls below 600 million litres for the first time since 2004",
+   "summary": "Wine Australia's report of 29 July 2026 shows exports for the year to June down 7% in value to $2.30 billion and down 6% in volume to 598 million litres. Sales to mainland China fell 15% to $756 million and sales to the United States fell 27%, while Canada, Singapore and Thailand grew. Wine Australia says global wine consumption is at its lowest since 1961 and that the decline looks like more than a short-term downturn.",
+   "url": "https://www.wineaustralia.com/news/media-releases/export-report-june-2026",
+   "published": "2026-07-29",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Action Priority",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Economic",
+    "Social"
+   ],
+   "relevance": "Riverland, Murray Darling-Swan Hill and Riverina growers supply much of Australia's export wine volume. A lasting drop in demand raises decisions about vineyard removal, water entitlements and what replaces wine grapes in these districts.",
+   "regions": [],
+   "scope": "Australia",
+   "sectors": [
+    "Viticulture and Wine"
+   ],
+   "trends": [
+    "Farm sectors re-sorting: vines out, almonds in, markets moving"
+   ],
+   "source": "Wine Australia",
+   "source_domain": "wineaustralia.com",
    "voice": "Government",
    "tier": 1
   },
@@ -8185,6 +8273,572 @@
    "source": "National Indigenous Times",
    "source_domain": "nit.com.au",
    "voice": "First Nations organisations and media",
+   "tier": 1
+  },
+  {
+   "id": 328,
+   "title": "Draft Loch Garry Future Service Strategy released",
+   "summary": "Goulburn-Murray Water released a draft strategy for the long-term future of the Loch Garry Flood Protection District near Bunbartha, where 9.6 kilometres of levees and a regulator more than a century old protect properties in minor and moderate floods. The regulator is expected to reach the end of its life within 20 years, and the corporation cites the cost of a full upgrade and the risk of more frequent and intense floods. Current operations stay the same, and the board was due to consider the strategy later in 2026.",
+   "url": "https://www.g-mwater.com.au/news-updates/notices/draft-loch-garry-future-service-strategy-released.html",
+   "published": "2026-05-27",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Action Priority",
+   "horizon": [
+    "Now",
+    "+20yr"
+   ],
+   "steep": [
+    "Environmental",
+    "Political"
+   ],
+   "relevance": "Ageing flood protection works on the lower Goulburn floodplain will need a decision about who pays and what level of protection continues as floods become more frequent.",
+   "regions": [
+    "Murray Riverina (NSW-Victoria border)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Growing recognition that Basin climate risk cuts both ways"
+   ],
+   "source": "Goulburn-Murray Water",
+   "source_domain": "g-mwater.com.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 330,
+   "title": "36 million litre tank strengthens Shepparton's water security",
+   "summary": "Goulburn Valley Water began filling a new 36 million litre treated water tank at its Shepparton operations centre, a $22.4 million project that lifts the city's drinking water storage by 40 per cent. The corporation says the extra storage supports growth in the region and reduces the chance of customers losing supply during peak demand or interruptions.",
+   "url": "https://gvwater.vic.gov.au/about-us/news-centre/-news-and-media-releases/36-million-litre-tank-strengthens-sheppartons-water-security",
+   "published": "2026-10-30",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now",
+    "+10yr"
+   ],
+   "steep": [
+    "Technological",
+    "Economic"
+   ],
+   "relevance": "Town water storage is a quiet part of readiness for heat and supply interruptions, and Shepparton's upgrade shows a Basin city investing ahead of growth.",
+   "regions": [
+    "Murray Riverina (NSW-Victoria border)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Council budgets and town water costs"
+   ],
+   "source": "Goulburn Valley Water",
+   "source_domain": "gvwater.vic.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 332,
+   "title": "El Niño: what it means for Australia's climate",
+   "summary": "The Bureau of Meteorology confirmed on 16 June 2026 that the Pacific had moved into an El Niño phase, after reporting signs of it since March. Most models pointed to a strong to very strong event lasting well into the second half of the year, with drier winter and spring conditions more likely across central and eastern Australia.",
+   "url": "https://www.bom.gov.au/news-and-media/el-nino-what-it-means-for-australias-climate",
+   "published": "2026-06-16",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Environmental"
+   ],
+   "relevance": "El Niño winters and springs tend to cut the rain that fills Basin storages and wets floodplains, so this declaration set the conditions for water, farming and environmental watering decisions through 2026-27.",
+   "regions": [],
+   "scope": "Australia",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Intensifying climate-driven water scarcity outlook for the Basin"
+   ],
+   "source": "Bureau of Meteorology",
+   "source_domain": "bom.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 333,
+   "title": "El Niño strength doesn't always match impact on Australia",
+   "summary": "On 15 September 2026 the Bureau said this El Niño could become the strongest since reliable records began in 1950, with central Pacific sea temperatures forecast to pass 3.0°C above average. It also cautioned that strength and rainfall impact do not move together. Very warm seas around Australia can still feed rain systems, while a positive Indian Ocean Dipole later in spring would raise the odds of a dry south-east.",
+   "url": "https://www.bom.gov.au/news-and-media/el-nino-strength-doesnt-always-match-impact-on-australia",
+   "published": "2026-09-15",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Environmental"
+   ],
+   "relevance": "Basin water managers and farmers are planning around a possible record-strength El Niño whose effect on inflows could range from severe drying to near-normal rain, which makes flexible plans worth more than a single forecast.",
+   "regions": [],
+   "scope": "Australia",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Growing recognition that Basin climate risk cuts both ways"
+   ],
+   "source": "Bureau of Meteorology",
+   "source_domain": "bom.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 334,
+   "title": "Annual environmental water priorities 2026–27",
+   "summary": "The NSW environmental water plan for 2026-27, updated on 9 July 2026, prepares for dry conditions in the Lachlan, Macquarie, Namoi and Murrumbidgee and dry to very dry conditions in the Barwon-Darling. It reports dam storages at about 49 per cent in June and expected to fall, and sets priorities such as a spring pulse to the Macquarie Marshes and protecting fish and turtle refuges in the lower Murrumbidgee.",
+   "url": "https://www.environment.nsw.gov.au/topics/water/water-for-the-environment/planning-and-reporting/annual-environmental-water-priorities-2026-27-water-environment",
+   "published": "2026-07-09",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Action Priority",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Environmental",
+    "Political"
+   ],
+   "relevance": "The plan names the risk of long cease-to-flow periods and loss of fish refuges in the Barwon-Darling, the reaches that feed Menindee, where mass fish deaths have happened before.",
+   "regions": [
+    "Central Murrumbidgee-Lachlan (NSW)",
+    "Murray Riverina (NSW-Victoria border)",
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "Intensifying climate-driven water scarcity outlook for the Basin",
+    "Recurring mass fish deaths and algal events in the Barwon-Darling/Menindee system"
+   ],
+   "source": "NSW Department of Climate Change, Energy, the Environment and Water: Environment and Heritage",
+   "source_domain": "environment.nsw.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 336,
+   "title": "Helping native aquatic plants return to the Coorong",
+   "summary": "Adelaide University researchers working with the Healthy Coorong, Healthy Basin program have started a field trial to bring Ruppia tuberosa back to the Coorong North Lagoon, where it has not returned since the Millennium Drought. Seed-rich sediment collected from the dry bed of Lake Cantara was ferried out by kayak and spread through the water, a method the department says is being used for the first time. The site will be monitored through the year for growth and survival.",
+   "url": "https://www.environment.sa.gov.au/news-hub/news/articles/2026/11/helping-native-aquatic-plants-return-to-the-coorong",
+   "published": "2026-10-23",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Environmental",
+    "Technological"
+   ],
+   "relevance": "Ruppia underpins food and habitat for Coorong fish and waterbirds, so a workable way to re-establish it would matter for the whole Ramsar site at the end of the Basin.",
+   "regions": [
+    "South Australian Murray"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "River repair done together"
+   ],
+   "source": "SA Department for Environment and Water",
+   "source_domain": "environment.sa.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 337,
+   "title": "Goulburn Valley water makes a long journey with big results",
+   "summary": "An 80 GL autumn release of Commonwealth environmental water down the Goulburn River in March and April 2026 was followed about 1,500 km to the Coorong. Around 60 GL reached the Lower Lakes, and salinity in the northern Coorong fell by 35 parts per thousand over the two months. Along the way the flow helped golden perch and silver perch move and kept Lower Lakes wetlands from drying.",
+   "url": "https://www.environment.sa.gov.au/news-hub/news/articles/2026/09/goulburn-valley-water-makes-a-long-journey-with-big-results",
+   "published": "2026-08-06",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Environmental"
+   ],
+   "relevance": "One parcel of environmental water did measurable work in Victoria and South Australia during a dry period, the kind of evidence the Basin Plan review is asking for.",
+   "regions": [
+    "Murray Riverina (NSW-Victoria border)",
+    "South Australian Murray"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "River repair done together"
+   ],
+   "source": "SA Department for Environment and Water",
+   "source_domain": "environment.sa.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 338,
+   "title": "Vegetation mapping to improve floodplain and wetland health",
+   "summary": "South Australia has started mapping vegetation across the River Murray floodplain from the border to Wellington, the first mapping at this scale since 2003. Maps built from satellite and other remote sensing imagery are being checked by field teams between October 2026 and February 2027. They will show which plant communities are flooded at different flow rates and which are most exposed in long dry spells.",
+   "url": "https://www.environment.sa.gov.au/news-hub/news/articles/2026/11/vegetation-mapping-to-improve-floodplain-and-wetland-health",
+   "published": "2026-11-19",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Blind Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Environmental",
+    "Technological"
+   ],
+   "relevance": "Choices about where to send scarce environmental water on the lower Murray floodplain have rested on a vegetation baseline more than twenty years old, drawn before the worst of the Millennium Drought and the 2022-23 flood.",
+   "regions": [
+    "South Australian Murray"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "Increasing adoption of remote-sensing, AI and blockchain technology in Basin water management"
+   ],
+   "source": "SA Department for Environment and Water",
+   "source_domain": "environment.sa.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 339,
+   "title": "Could fish screens cut irrigator costs?",
+   "summary": "The Murraylands and Riverland Landscape Board and Woolenook Fruits at Murtho have been comparing a screened and an unscreened River Murray pump since June 2025. Early results show the screened pump's filters needed fewer flushing cycles per hour of irrigation, and the trial will next measure power use through the 2026-27 season. Research cited by the board suggests screens can cut losses of native fish into pumps by up to 90 per cent.",
+   "url": "https://www.landscape.sa.gov.au/mr/blog/could-fish-screens-cut-irrigator-costs",
+   "published": "2026-11-04",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Environmental",
+    "Technological",
+    "Economic"
+   ],
+   "relevance": "If screens save growers money as well as fish, a native fish measure that farming and conservation groups both support could spread through Basin irrigation on its own merits.",
+   "regions": [
+    "South Australian Murray"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Horticulture (Fruit, Vegetables and Nuts)"
+   ],
+   "trends": [
+    "River repair done together"
+   ],
+   "source": "Murraylands and Riverland Landscape Board",
+   "source_domain": "landscape.sa.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 340,
+   "title": "Keeping avocado trees cool when the heat is on",
+   "summary": "Renmark recorded 49.6°C during the 2025-26 season, and the Murraylands and Riverland Landscape Board is testing overhead cooling irrigation with avocado and table grape growers. On 25 January 2026, when the air reached 46°C, cooling pulses brought canopy temperatures down by more than 6°C within two hours. The next stage will tune the trigger temperatures and how much water the system uses.",
+   "url": "https://www.landscape.sa.gov.au/mr/blog/keeping-avocado-trees-cool-when-the-heat-is-on",
+   "published": "2026-10-19",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Environmental",
+    "Technological",
+    "Economic"
+   ],
+   "relevance": "Riverland horticulture is adapting to heat near 50°C with a method that itself draws on river water, a trade-off that will grow as very hot days become more common.",
+   "regions": [
+    "South Australian Murray"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Horticulture (Fruit, Vegetables and Nuts)"
+   ],
+   "trends": [],
+   "source": "Murraylands and Riverland Landscape Board",
+   "source_domain": "landscape.sa.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 342,
+   "title": "H5 bird flu in the MDB",
+   "summary": "CSIRO reported on 19 November 2026 that its testing of waterbird droppings from remote Basin wetlands has so far found only low pathogenicity strains of avian influenza, while confirmed H5 cases remain mostly coastal with isolated inland detections. The team pairs the sampling with nearly ten years of GPS tracking of ibis, egrets and spoonbills, which shows an inland flyway from south-eastern Australia to Queensland. Researchers say the effect of H5 on many native species is still unknown.",
+   "url": "https://www.csiro.au/en/news/all/articles/2026/november/h5-bird-flu-in-the-mdb",
+   "published": "2026-11-19",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Blind Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Environmental",
+    "Technological"
+   ],
+   "relevance": "Most national surveillance is on the coast, so the Basin's large inland breeding colonies are lightly watched places where an outbreak could do great harm, and water managers have little evidence yet to guide watering decisions.",
+   "regions": [],
+   "scope": "Whole of Basin",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "Emerging H5N1 wildlife-disease risk spreading through Basin wetlands"
+   ],
+   "source": "CSIRO",
+   "source_domain": "csiro.au",
+   "voice": "Research",
+   "tier": 1
+  },
+  {
+   "id": 343,
+   "title": "Lower Murray River at risk as climate change cuts river flows",
+   "summary": "Two University of Technology Sydney visiting fellows report that river levels on the Upper Murray, where little or no water is extracted, have fallen since the early 1990s in step with lower rainfall. They argue that recent flows have not reversed three decades of decline and that the Lower Murray is exposed as a result. The work is a preprint that has not yet been peer reviewed.",
+   "url": "https://www.uts.edu.au/news/2026/09/lower-murray-river-at-risk-as-climate-change-cuts-river-flows",
+   "published": "2026-09-25",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "+10yr",
+    "+20yr"
+   ],
+   "steep": [
+    "Environmental"
+   ],
+   "relevance": "If the decline in the headwaters is driven by climate and not extraction, water recovery alone cannot protect the Lower Murray, which sharpens the Basin Plan review's question about planning for less water.",
+   "regions": [
+    "Murray Riverina (NSW-Victoria border)",
+    "South Australian Murray"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Intensifying climate-driven water scarcity outlook for the Basin"
+   ],
+   "source": "University of Technology Sydney",
+   "source_domain": "uts.edu.au",
+   "voice": "Research",
+   "tier": 1
+  },
+  {
+   "id": 344,
+   "title": "Australasian bittern sightings bring hope this World Wetlands Day",
+   "summary": "University of New England researchers recorded the endangered Australasian bittern in the Gwydir wetlands during Flow-MER surveys, including a calling male they believe was trying to breed and a second bird seen by a landholder on Mallowa Creek in May 2025. The species once bred regularly in the Gwydir and had nearly disappeared from it. The records came while the wetlands were inundated with Commonwealth and NSW environmental water.",
+   "url": "https://www.une.edu.au/about-une/news-and-events/news/2026/02/australasian-bittern-sightings-bring-hope-this-world-wetlands-day",
+   "published": "2026-02-02",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Environmental"
+   ],
+   "relevance": "It links environmental water deliveries in a northern Basin Ramsar wetland to the possible return of a nationally endangered bird, though breeding success has not been confirmed.",
+   "regions": [
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "River repair done together"
+   ],
+   "source": "University of New England",
+   "source_domain": "une.edu.au",
+   "voice": "Research",
+   "tier": 1
+  },
+  {
+   "id": 345,
+   "title": "Day 19, Moree to Thargomindah",
+   "summary": "On 26 October 2026 the Eastern Australian Waterbird Survey found low waterbird numbers on the Ramsar-listed Gwydir wetlands and two of the three Narran Lakes dry, with several thousand grey teal gathered on Clear Lake. The Yantabulla wetlands that link the Warrego and Paroo were completely dry. At Currawinya, saline Lake Wyara was dry and Lake Numalla about 85 per cent full.",
+   "url": "https://www.unsw.edu.au/research/ecosystem/our-research/rivers-and-wetlands/eastern-australian-waterbird-survey/2026-waterbird-survey-daily-blog/day-19-moree-to-thargomindah",
+   "published": "2026-10-26",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Environmental"
+   ],
+   "relevance": "Three internationally listed wetland systems in the northern Basin were dry or holding few birds going into an El Niño summer, which narrows the refuges waterbirds can fall back on.",
+   "regions": [
+    "Northern Basin (Queensland)",
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "Intensifying climate-driven water scarcity outlook for the Basin"
+   ],
+   "source": "UNSW Sydney, including the Centre for Ecosystem Science",
+   "source_domain": "unsw.edu.au",
+   "voice": "Research",
+   "tier": 1
+  },
+  {
+   "id": 346,
+   "title": "Day 22, Tibooburra to Sydney",
+   "summary": "The survey flew eleven transects over the Macquarie Marshes on 29 October 2026 and found most of the Marshes dry, with shallow flooding in a few areas that depended on an environmental release from Burrendong Dam. No ibis, egrets, herons, spoonbills or cormorants were breeding at the known rookery sites. Lake Cowal had dried back after two wet years but still held thousands of waterbirds, and the survey leader wrote that the expanding gold mine is destroying part of the lake edge and bed.",
+   "url": "https://www.unsw.edu.au/research/ecosystem/our-research/rivers-and-wetlands/eastern-australian-waterbird-survey/2026-waterbird-survey-daily-blog/day-22-tibooburra-to-sydney",
+   "published": "2026-10-29",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Blind Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Environmental"
+   ],
+   "relevance": "A Ramsar wetland that was listed as a threatened ecological community in January 2026 went through spring with no colonial waterbird breeding, and a mine expansion on one of the Lachlan's main waterbird lakes is getting little attention in Basin debates.",
+   "regions": [
+    "Central Murrumbidgee-Lachlan (NSW)",
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [],
+   "source": "UNSW Sydney, including the Centre for Ecosystem Science",
+   "source_domain": "unsw.edu.au",
+   "voice": "Research",
+   "tier": 1
+  },
+  {
+   "id": 347,
+   "title": "Day 25, Goolwa to Goolwa",
+   "summary": "Surveying the Coorong and Lower Lakes on 4 November 2026, the team saw a pelican colony of roughly 1,000 or more birds on eggs and with chicks in the South Coorong, and five or six ibis and spoonbill rookeries on the lakes. The Coorong was shallower than in earlier years and migratory shorebirds were few. The survey leader had expected more birds given the drying inland, and suggested enough water remains elsewhere that the lakes are not yet acting as a drought refuge.",
+   "url": "https://www.unsw.edu.au/research/ecosystem/our-research/rivers-and-wetlands/eastern-australian-waterbird-survey/2026-waterbird-survey-daily-blog/day-25-goolwa-to-goolwa",
+   "published": "2026-11-04",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Environmental"
+   ],
+   "relevance": "The Lower Lakes and Coorong become a refuge when inland wetlands dry, so their condition and bird numbers over the coming summer will show how hard the El Niño is biting.",
+   "regions": [
+    "South Australian Murray"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "River repair done together"
+   ],
+   "source": "UNSW Sydney, including the Centre for Ecosystem Science",
+   "source_domain": "unsw.edu.au",
+   "voice": "Research",
+   "tier": 1
+  },
+  {
+   "id": 348,
+   "title": "Day 26, Goolwa to Swan Hill",
+   "summary": "On 5 November 2026 the survey found Lake Hindmarsh in the Wimmera with water over about 40 per cent of its area and waterbirds in the thousands, probably tens of thousands, including nesting whiskered terns. Lake Albacutya was dry. Near Kerang, Middle Lake held a very large straw-necked ibis rookery with thousands of nesting birds, and ibis were also breeding at Banrock Station and in the Riverland.",
+   "url": "https://www.unsw.edu.au/research/ecosystem/our-research/rivers-and-wetlands/eastern-australian-waterbird-survey/2026-waterbird-survey-daily-blog/day-26-goolwa-to-swan-hill",
+   "published": "2026-11-05",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Environmental"
+   ],
+   "relevance": "While northern Basin wetlands dried, parts of the southern Basin and the Wimmera were carrying large numbers of breeding waterbirds, which shows where refuge habitat sat in spring 2026.",
+   "regions": [
+    "Murray Riverina (NSW-Victoria border)",
+    "South Australian Murray",
+    "Wimmera-Mallee (Victoria)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "River repair done together"
+   ],
+   "source": "UNSW Sydney, including the Centre for Ecosystem Science",
+   "source_domain": "unsw.edu.au",
+   "voice": "Research",
+   "tier": 1
+  },
+  {
+   "id": 349,
+   "title": "Confluences: Joining the Dots for Fish and River Health Across the Murray–Darling Basin",
+   "summary": "A One Basin CRC project co-led by Charles Sturt University and OzFish Unlimited is pooling fish and river records held by universities, agencies and community groups into one open repository. OzFish is contributing more than ten years of citizen science from over 500 mapped sites across the Basin. The team also plans a framework for ranking fish passage and habitat works.",
+   "url": "https://onebasin.com.au/confluences-joining-the-dots-for-fish-and-river-health-across-the-murray-darling-basin/",
+   "published": "2026-10-13",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Environmental",
+    "Technological",
+    "Social"
+   ],
+   "relevance": "Native fish numbers are still falling despite recovery programs, and scattered data is one reason it is hard to see where fishways and habitat works would do most good.",
+   "regions": [],
+   "scope": "Whole of Basin",
+   "sectors": [
+    "Aquaculture and Fisheries",
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "River repair done together"
+   ],
+   "source": "One Basin CRC",
+   "source_domain": "onebasin.com.au",
+   "voice": "Research",
    "tier": 1
   },
   {
@@ -9451,6 +10105,37 @@
    "tier": 1
   },
   {
+   "id": 417,
+   "title": "New interactive flood maps help South Australians stay prepared",
+   "summary": "South Australia's Department for Environment and Water has launched FloodAware SA, an online map where people can search an address to see likely flood extent and, where available, depth. It includes River Murray flood scenarios and historical flood information, and replaces an earlier map that was opened almost 50,000 times last year.",
+   "url": "https://www.environment.sa.gov.au/news-hub/news/articles/2026/11/new-interactive-flood-maps-help-south-australians-stay-prepared",
+   "published": "2026-11-11",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Technological",
+    "Environmental"
+   ],
+   "relevance": "After the 2022-23 River Murray flood, clear property-level flood information is a basic need for river communities, shack owners and councils. Other Basin states could offer the same in one place.",
+   "regions": [
+    "South Australian Murray"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "Growing recognition that Basin climate risk cuts both ways"
+   ],
+   "source": "SA Department for Environment and Water",
+   "source_domain": "environment.sa.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
    "id": 418,
    "title": "SANTS News, June 2026: Water Act review session for First Nations people planned for Berri is cancelled",
    "summary": "SA Native Title Services told native title holders that First Nations engagement for the independent review of the Water Act 2007 would include a South Australian session in Port Adelaide on 6 July 2026, and noted that the session planned for Berri had been cancelled. The review is looking at how the Act can better reflect the United Nations Declaration on the Rights of Indigenous Peoples, with a final report due by 28 February 2027.",
@@ -9543,6 +10228,103 @@
    "tier": null
   },
   {
+   "id": 423,
+   "title": "Council welcomes support for growers",
+   "summary": "Horticulture producers in Mildura, Swan Hill, Gannawarra and Loddon affected by the March 2026 rain and flood event can now apply for recovery grants of up to $25,000 and concessional loans of up to $250,000 under joint Commonwealth and Victorian disaster funding. The announcement came about eight months after the event, after Mildura's mayor wrote to the Prime Minister and the council worked alongside the Sunraysia Table Grape Growers Association.",
+   "url": "https://www.mildura.vic.gov.au/Latest-News/Council-welcomes-support-for-growers",
+   "published": "2026-11-04",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Blind Spot",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Economic",
+    "Political"
+   ],
+   "relevance": "Sunraysia's table grape and horticulture exports are a large part of the lower Murray economy, and growers waited most of a year for disaster support. The delay shows how slowly recovery arrangements reach irrigated horticulture after extreme weather.",
+   "regions": [
+    "Wimmera-Mallee (Victoria)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Horticulture (Fruit, Vegetables and Nuts)"
+   ],
+   "trends": [
+    "Growing recognition that Basin climate risk cuts both ways"
+   ],
+   "source": "Mildura Rural City Council",
+   "source_domain": "mildura.vic.gov.au",
+   "voice": "Local government and regional bodies",
+   "tier": 1
+  },
+  {
+   "id": 424,
+   "title": "Community voices shape Council's future financial sustainability",
+   "summary": "More than 250 Mildura residents took part in surveys, pop-up sessions in Ouyen, Mildura and Merbein and a workshop to shape the council's 10-year Financial Sustainability Strategy. Their message was to concentrate on essential services such as roads, waste and public safety, do fewer things and do them better, share facilities and rely less on rates alone.",
+   "url": "https://www.mildura.vic.gov.au/Latest-News/Community-voices-shape-Councils-future-financial-sustainability",
+   "published": "2026-06-23",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+10yr"
+   ],
+   "steep": [
+    "Values",
+    "Political"
+   ],
+   "relevance": "Basin councils face rising costs and limited rate bases, and what residents will trade off says a lot about local values. The choices made here affect which services small Mallee towns such as Ouyen keep.",
+   "regions": [
+    "Wimmera-Mallee (Victoria)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "Council budgets and town water costs"
+   ],
+   "source": "Mildura Rural City Council",
+   "source_domain": "mildura.vic.gov.au",
+   "voice": "Local government and regional bodies",
+   "tier": 1
+  },
+  {
+   "id": 431,
+   "title": "Irrigators have their say on future Rural Water Services",
+   "summary": "More than 50 irrigators and stock and domestic customers met Lower Murray Water at four sessions in Red Cliffs, Mildura, Merbein and the Millewa in September 2026 as part of its 2028-2033 price submission. They asked for reliable delivery, better water quality, renewal of infrastructure and clearer information on prices and energy costs. They also raised concerns about the long-term viability of irrigation districts as land use and water availability change.",
+   "url": "https://www.lmw.vic.gov.au/latest-news/irrigators-have-their-say-on-future-rural-water-services/",
+   "published": "2026-10-15",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Economic",
+    "Values"
+   ],
+   "relevance": "The older Sunraysia irrigation districts carry fixed network costs shared among a changing customer base. What irrigators are prepared to pay for, and whether the districts stay viable, will shape the next price period and the region's rural plan to 2050.",
+   "regions": [
+    "Wimmera-Mallee (Victoria)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Horticulture (Fruit, Vegetables and Nuts)",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Rising fuel and input costs compounding water-driven cost pressure on Basin irrigators"
+   ],
+   "source": "Lower Murray Water",
+   "source_domain": "lmw.vic.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
    "id": 435,
    "title": "Moree residents put privacy and oversight questions to police about the town's drone program",
    "summary": "Moree Online News collected residents' questions and put them to NSW Police at an information session on 11 November 2026 about the POLAIR Remote trial. Two drones on the roof of Moree police station are flown by pilots at Bankstown and can be sent to triple-zero calls ahead of officers. Police said cameras record only when evidence or public safety requires it, while the Aboriginal Legal Service NSW/ACT questioned the consultation with Aboriginal communities and other residents supported keeping the drones.",
@@ -9604,6 +10386,39 @@
    "tier": 2
   },
   {
+   "id": 438,
+   "title": "NSW Government stops work on a Keepit Dam pipeline for Tamworth after downstream objections",
+   "summary": "The NSW Government announced on 5 November 2026 that a preliminary business case had recommended a pipeline from Keepit Dam to Tamworth, and that the Water Minister had directed that work towards a full business case not continue. The reasons given were strong objections from downstream communities and water users and the cost, put at $13.6 million for further planning and more than $340 million to build. The government will instead ask WaterNSW to start approvals for future operation of the existing Chaffey pipeline.",
+   "url": "https://www.water.dcceew.nsw.gov.au/news/investigations-tamworths-water-future-complete",
+   "published": "2026-11-05",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+10yr"
+   ],
+   "steep": [
+    "Political",
+    "Environmental"
+   ],
+   "relevance": "The decision leaves Keepit Dam water in the Namoi valley for downstream users, and leaves the long-term supply of Tamworth, the largest town on the Namoi system, to smaller measures. The next drought will test that choice for every town from Gunnedah to Walgett.",
+   "regions": [
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Intensifying climate-driven water scarcity outlook for the Basin"
+   ],
+   "source": "NSW Department of Climate Change, Energy, the Environment and Water: Water",
+   "source_domain": "water.dcceew.nsw.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
    "id": 444,
    "title": "NSW offers about 130 surrendered water licences to Aboriginal organisations one year into its Aboriginal Water Strategy",
    "summary": "One year after launching its first Aboriginal Water Strategy, the NSW Government reports that around 130 water licences, amounting to about 8,250 shares surrendered to the Minister over many years, have been offered to about 35 Aboriginal organisations. It also issued 121 Aboriginal cultural water licences of up to 10 megalitres each, taking the total to 127. The 2026 Budget committed $10.7 million over two years to carry the strategy out.",
@@ -9640,6 +10455,41 @@
    "tier": 1
   },
   {
+   "id": 446,
+   "title": "Gwydir floodplain harvesting and supplementary take restricted under an order tied to Menindee Lakes storage",
+   "summary": "The NSW water allocation statement for the Gwydir of 7 August 2026 records that floodplain harvesting and supplementary water extraction were restricted under a Section 324 order in force until 30 September 2026. The restrictions were temporarily lifted because active storage in the upper lakes at Menindee had risen above 250 gigalitres. The new general security allocation for 2026-27 stayed at zero, with account balances at 86 per cent, or 439 gigalitres.",
+   "url": "https://www.water.dcceew.nsw.gov.au/sites/default/files/2026-08/was-gwydir-20260807.pdf",
+   "published": "2026-08-07",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Environmental",
+    "Political"
+   ],
+   "relevance": "It shows a northern valley's access to flood flows being switched on and off according to water held far downstream at Menindee, which puts connectivity rules into daily practice. Irrigators near Moree and communities on the lower Darling both have a direct interest in where the trigger sits.",
+   "regions": [
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Irrigated Broadacre Cropping (Cotton and Rice)",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "NSW and Queensland tightening floodplain harvesting compliance amid persistent metering gaps",
+    "Recurring mass fish deaths and algal events in the Barwon-Darling/Menindee system"
+   ],
+   "source": "NSW Department of Climate Change, Energy, the Environment and Water: Water",
+   "source_domain": "water.dcceew.nsw.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
    "id": 451,
    "title": "Moree unveils a Blue Plaque marking the 1965 Freedom Ride at the Memorial Hall",
    "summary": "Moree Plains Shire Council unveiled a NSW Blue Plaque on 13 August 2026 recognising Moree's place in the 1965 Freedom Ride. A Moree Elder unveiled the plaque after a smoking ceremony and a Welcome to Country, with councillors, the Moree Local Aboriginal Land Council and Elders present. A shared lunch followed, where people reflected on what the Freedom Ride meant.",
@@ -9667,6 +10517,199 @@
    "source_domain": "netimes.com.au",
    "voice": "Regional, rural and local news",
    "tier": 2
+  },
+  {
+   "id": 453,
+   "title": "Balonne Shire reports new industrial and housing land and rising property prices in St George and Dirranbandi",
+   "summary": "Balonne Shire Council says the shire is growing against a national property downturn, with a 10-lot industrial estate beside the St George airport, nine hangar allotments, 38 house lots in planning in St George and $1.85 million of housing infrastructure under way in Dirranbandi. The mayor put the median house price at about $370,000, up about 20 per cent in a year. Council also lists proposed projects in agricultural processing, ammonia made with renewable energy, vertical horticulture and bioenergy.",
+   "url": "https://www.balonne.qld.gov.au/About-Council/Publications-Media/News/REGION-DEFIES-METRO-DOWNTURN",
+   "published": "2026-11-18",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Economic",
+    "Social"
+   ],
+   "relevance": "St George and Dirranbandi are the Lower Balonne irrigation towns often cited in debate about the local effects of water recovery. Council's account of growth and housing demand in a drought-declared shire is a counter-signal worth testing against other evidence.",
+   "regions": [
+    "Northern Basin (Queensland)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Regional Processing, Transport and Logistics"
+   ],
+   "trends": [
+    "Housing pressure and new ways to house people"
+   ],
+   "source": "Balonne Shire Council",
+   "source_domain": "balonne.qld.gov.au",
+   "voice": "Local government and regional bodies",
+   "tier": 1
+  },
+  {
+   "id": 454,
+   "title": "Balonne mayor says a cut to the federal share of disaster recovery funding would hit south-west Queensland roads",
+   "summary": "Balonne Shire Council said on 12 August 2026 that the Australian Government planned to reduce its share of Disaster Recovery Funding Arrangements costs from 65 per cent to an even split with Queensland. The mayor said the shire had needed more than $135 million over five years to repair flood-damaged roads, about double its rates income for that period, and asked for the change to be dropped. Goondiwindi's mayor reported on 10 November 2026 that the Australian Government had since reversed the proposed changes.",
+   "url": "https://www.balonne.qld.gov.au/About-Council/Publications-Media/News/FEDERAL-DEAL-A-DISASTER-FOR-SOUTH-WEST-QUEENSLAND",
+   "published": "2026-08-12",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Political",
+    "Economic"
+   ],
+   "relevance": "Flood repair in the Lower Balonne depends on disaster funding far larger than a small council's own income. The episode shows how exposed Basin councils are to changes in cost sharing between governments as floods recur.",
+   "regions": [
+    "Northern Basin (Queensland)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "Growing recognition that Basin climate risk cuts both ways"
+   ],
+   "source": "Balonne Shire Council",
+   "source_domain": "balonne.qld.gov.au",
+   "voice": "Local government and regional bodies",
+   "tier": 1
+  },
+  {
+   "id": 455,
+   "title": "Drought declared across Balonne, Goondiwindi, Southern Downs and part of Maranoa",
+   "summary": "Balonne Shire Council reported on 29 July 2026 that the Queensland Government had drought-declared Balonne, Goondiwindi, Southern Downs and part of Maranoa after prolonged below-average rainfall. The declaration reopens interest-free emergency drought loans of up to $50,000 and carry-on finance loans of up to $250,000 through QRIDA. The mayor noted that floodwater from upstream rain had passed down the rivers earlier in 2026 while local pastures mostly missed out.",
+   "url": "https://www.balonne.qld.gov.au/About-Council/Publications-Media/News/BALONNE-DROUGHT-DECLARATION-SUPPORTS-OUR-LOCAL-ECONOMY",
+   "published": "2026-07-29",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Environmental",
+    "Economic"
+   ],
+   "relevance": "The declaration covers most of the Queensland Border Rivers and Lower Balonne country. A flood in the rivers and drought in the paddocks in the same year shows how river flow and local rainfall can diverge in the northern Basin.",
+   "regions": [
+    "Northern Basin (Queensland)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Dryland Grazing and Livestock"
+   ],
+   "trends": [
+    "Growing recognition that Basin climate risk cuts both ways",
+    "Intensifying climate-driven water scarcity outlook for the Basin"
+   ],
+   "source": "Balonne Shire Council",
+   "source_domain": "balonne.qld.gov.au",
+   "voice": "Local government and regional bodies",
+   "tier": 1
+  },
+  {
+   "id": 459,
+   "title": "Goondiwindi council asks the Bureau of Meteorology to fix river gauges that failed during October rain",
+   "summary": "Goondiwindi's mayor reported on 27 October 2026 that several Bureau of Meteorology river gauges in the catchment had outages or reporting problems during a weekend of widespread rain, when Coolmunda Dam passed 100 per cent of capacity. Council has raised the failures with the Bureau as urgent and wants them investigated and fixed before the next major weather event. The mayor noted the failures happened in a moderate event and not a major flood.",
+   "url": "https://www.grc.qld.gov.au/News-and-Community/News/Council-News/2026/FTMD-–-27-October-2026",
+   "published": "2026-10-27",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Blind Spot",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Technological",
+    "Environmental"
+   ],
+   "relevance": "River gauges are the main real-time warning for towns and landholders along the Macintyre and the Border Rivers, so gaps in the network are a flood safety risk. The fault showed up in a small event, which leaves time to fix it before a large one.",
+   "regions": [
+    "Northern Basin (Queensland)",
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "Growing recognition that Basin climate risk cuts both ways"
+   ],
+   "source": "Goondiwindi Regional Council",
+   "source_domain": "grc.qld.gov.au",
+   "voice": "Local government and regional bodies",
+   "tier": 1
+  },
+  {
+   "id": 460,
+   "title": "Goondiwindi's levee restoration, worth nearly $70 million, is on time and on budget with seven locals employed",
+   "summary": "Goondiwindi's mayor reported on 10 November 2026 that the levee restoration project, the largest capital works the region has undertaken, began in August 2026 and is due for completion before the end of 2027. Works include 1.5 kilometres of sheet piling to deal with erosion of the levee bank, seven local people are employed and local spending is expected to pass $10 million. The project is fully funded through the joint Disaster Recovery Funding Arrangements.",
+   "url": "https://www.grc.qld.gov.au/News-and-Community/News/Council-News/2026/FTMD-10-11-2026",
+   "published": "2026-11-10",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now",
+    "+20yr"
+   ],
+   "steep": [
+    "Environmental",
+    "Economic",
+    "Political"
+   ],
+   "relevance": "The levee has protected Goondiwindi from Macintyre River floods for nearly 70 years, so its repair is central to the town's flood safety for decades ahead. It also shows disaster funding renewing protection as well as repairing damage.",
+   "regions": [
+    "Northern Basin (Queensland)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "Growing recognition that Basin climate risk cuts both ways"
+   ],
+   "source": "Goondiwindi Regional Council",
+   "source_domain": "grc.qld.gov.au",
+   "voice": "Local government and regional bodies",
+   "tier": 1
+  },
+  {
+   "id": 461,
+   "title": "Traprock landholders tell Goondiwindi's mayor their views on the Macintyre and Herries Range wind projects",
+   "summary": "Goondiwindi's mayor reported on 24 November 2026 that he had met landholders in the Traprock area about the existing Macintyre Wind Precinct and the proposed Herries Range Wind Project. He noted that council has no role in approving or rejecting renewable energy projects above one megawatt, which the Queensland Government assesses. Council says it will work for the most local opportunity and the least impact, and expects major developers to be good corporate citizens.",
+   "url": "https://www.grc.qld.gov.au/News-and-Community/News/Council-News/2026/FTMD-24-November-2026",
+   "published": "2026-11-24",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Values",
+    "Political"
+   ],
+   "relevance": "Large wind projects are operating and proposed on grazing country in the Border Rivers catchment, and landholders are taking their views to a council that does not decide the matter. The distance between where people speak and where decisions are made is a test of trust.",
+   "regions": [
+    "Northern Basin (Queensland)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Dryland Grazing and Livestock"
+   ],
+   "trends": [
+    "A local say and a fair share from energy and mining projects"
+   ],
+   "source": "Goondiwindi Regional Council",
+   "source_domain": "grc.qld.gov.au",
+   "voice": "Local government and regional bodies",
+   "tier": 1
   },
   {
    "id": 464,
@@ -9701,6 +10744,70 @@
    "tier": 1
   },
   {
+   "id": 466,
+   "title": "MDBA publishes Basin Plan Review discussion materials setting out emerging policy directions",
+   "summary": "The Murray-Darling Basin Authority released a public pack on 17 September 2026 describing the directions it is weighing for the Basin Plan Review. Ideas include halving the 55 requirements for water resource plans, limiting annual credits in sustainable diversion limit accounting, a structured process for adapting to climate change, new northern Basin flow objectives and a long-term native fish action plan. The pack says all 109 sustainable diversion limit units were assessed, risks were found in 11, and nothing in it is a settled position.",
+   "url": "https://www.mdba.gov.au/sites/default/files/publications/basin-plan-review-discussion-materials-september-2026.pdf",
+   "published": "2026-09-17",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+5yr",
+    "+10yr"
+   ],
+   "steep": [
+    "Political",
+    "Environmental"
+   ],
+   "relevance": "These are the clearest public signs so far of what the Review Report, due to governments in December 2026, may recommend for the next decade of Basin water management. The pack cites projected falls in median runoff in the southern Basin of about 9.5% by around 2030 and 14.3% by around 2050.",
+   "regions": [],
+   "scope": "Whole of Basin",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Intensifying climate-driven water scarcity outlook for the Basin",
+    "Widening trust gap between the MDBA and Basin communities over the Basin Plan review"
+   ],
+   "source": "Murray-Darling Basin Authority",
+   "source_domain": "mdba.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 467,
+   "title": "MDBA draft determination finds a 265 GL a year shortfall in SDL adjustment supply projects",
+   "summary": "On 1 October 2026 the MDBA released its draft reconciliation of the Sustainable Diversion Limit Adjustment Mechanism. It proposes a supply contribution of 340 GL a year against the 605 GL assumed in 2017, which reopens 265 GL a year against the Bridging the Gap recovery target, and an overall proposed adjustment of 118.8 GL. Public comment ran from 1 October to 1 November 2026 before the Authority finalises the determination.",
+   "url": "https://www.mdba.gov.au/publications-and-data/publications/2026-sdlam-draft-determination",
+   "published": "2026-10-01",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Action Priority",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Political",
+    "Environmental",
+    "Economic"
+   ],
+   "relevance": "The final figure decides how much more water must be recovered in the southern connected Basin, or whether limits change, so it sits at the centre of the buyback debate. The reconciliation counts only measures expected to be complete by 31 December 2026.",
+   "regions": [],
+   "scope": "Whole of Basin",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Escalating water buyback socioeconomic backlash from Basin towns and state governments"
+   ],
+   "source": "Murray-Darling Basin Authority",
+   "source_domain": "mdba.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
    "id": 469,
    "title": "Water Act review releases interim report with 39 draft recommendations for consultation",
    "summary": "The independent review of the Water Act 2007 opened consultation on its Interim Report on 4 November 2026, with submissions closing on 17 December 2026 and a final report due to government by 28 February 2027. It finds the Act's overall design broadly sound and puts forward 39 draft recommendations for testing. They include writing adaptive management and climate change into the objects, giving the Inspector-General access to state compliance data and models, creating an Office of Cultural Water and a First Nations Water Council, and resetting the approach to constraints.",
@@ -9728,6 +10835,33 @@
    ],
    "source": "Department of Climate Change, Energy, the Environment and Water, including the Commonwealth Environmental Water Holder",
    "source_domain": "dcceew.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 470,
+   "title": "Productivity Commission hands National Water Reform 2026 final report to government",
+   "summary": "The Productivity Commission's inquiry page shows its National Water Reform 2026 final report went to the Australian Government on 4 September 2026 and has not yet been released publicly. Two interim updates came out earlier: one on 19 June on water services reform directions, and one on 6 July giving a preliminary assessment of progress against the 2004 National Water Initiative. The government must table the report within 25 sitting days of receiving it.",
+   "url": "https://www.pc.gov.au/inquiries-and-research/water-reform-2026/",
+   "published": "2026-09-04",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Blind Spot",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Political"
+   ],
+   "relevance": "The report assesses how Basin states and the Commonwealth are performing on entitlements, markets, pricing, water accounting and environmental water, and it will sit beside the Basin Plan and Water Act reviews when governments decide next steps. Its findings are not yet public, so the Basin debate is running without them.",
+   "regions": [],
+   "scope": "Australia",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [],
+   "source": "Productivity Commission",
+   "source_domain": "pc.gov.au",
    "voice": "Government",
    "tier": 1
   },
@@ -9760,6 +10894,162 @@
    "tier": null
   },
   {
+   "id": 473,
+   "title": "NSW opens statutory review of Gwydir and Barwon-Darling floodplain management plans",
+   "summary": "On 20 July 2026 the NSW water department began a statutory review of the floodplain management plans for the Gwydir Valley and the Barwon-Darling, which expire on 30 June 2027. Submissions were open from 20 July to 9 August 2026. The plans set the rules for approving flood works, and the department says they do not cover floodplain harvesting licences.",
+   "url": "https://www.water.dcceew.nsw.gov.au/news/public-consultation-opens-gwydir-and-barwon-darling-floodplain-plans",
+   "published": "2026-07-20",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Action Priority",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Political",
+    "Environmental"
+   ],
+   "relevance": "Flood works shape how water moves across northern Basin floodplains and into the Barwon-Darling, so the replacement plans affect both landholders and downstream connectivity. The review runs alongside wider scrutiny of floodplain harvesting in northern NSW.",
+   "regions": [
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Irrigated Broadacre Cropping (Cotton and Rice)"
+   ],
+   "trends": [
+    "NSW and Queensland tightening floodplain harvesting compliance amid persistent metering gaps"
+   ],
+   "source": "NSW Department of Climate Change, Energy, the Environment and Water: Water",
+   "source_domain": "water.dcceew.nsw.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 474,
+   "title": "NSW reinstates northern Basin water restrictions as upper Menindee Lakes fall below 250 GL",
+   "summary": "NSW reinstated temporary restrictions on specified licences in the Barwon-Darling and northern tributaries on 24 September 2026, after active storage in the upper Menindee Lakes dropped to 248 GL. Restrictions first applied in April, were lifted after rain in May, and returned when storage fell back under the 250 GL trigger. Town supplies, basic landholder rights and stock and domestic licences are not affected.",
+   "url": "https://www.water.dcceew.nsw.gov.au/news/temporary-water-restrictions-reinstated-menindee-lakes-fall-below-trigger",
+   "published": "2026-09-24",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Action Priority",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Environmental",
+    "Political"
+   ],
+   "relevance": "The trigger protects up to 12 months of supply for Menindee, Pooncarie and the lower Darling-Baaka, and it also limits floodplain harvesting under the Barwon-Darling water sharing plan. It is a direct sign of how dry the northern Basin was in 2026.",
+   "regions": [
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Irrigated Broadacre Cropping (Cotton and Rice)",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Intensifying climate-driven water scarcity outlook for the Basin",
+    "NSW and Queensland tightening floodplain harvesting compliance amid persistent metering gaps"
+   ],
+   "source": "NSW Department of Climate Change, Energy, the Environment and Water: Water",
+   "source_domain": "water.dcceew.nsw.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 478,
+   "title": "ABARES weekly update: Murray allocation price at $295 a megalitre and Basin storages at 67% in late October 2026",
+   "summary": "The ABARES weekly climate, water and agricultural update for the week ending 29 October 2026 reports Basin storages at 14,996 GL, or 67% of capacity, close to the level a year earlier. Allocation prices in the Victorian Murray below the Barmah Choke fell from $324 to $295 a megalitre over the week. Trade from the Goulburn and the Murrumbidgee to the Murray, and downstream through the Choke, was closed.",
+   "url": "https://www.agriculture.gov.au/abares/products/weekly_update/weekly-update-261029",
+   "published": "2026-10-29",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Economic",
+    "Environmental"
+   ],
+   "relevance": "Spring prices near $300 a megalitre are well above the 20-year average of $177 reported by WSP and feed directly into planting decisions for rice, cotton, dairy and horticulture. Closed trade routes limit how far water can move to where demand is highest.",
+   "regions": [],
+   "scope": "Whole of Basin",
+   "sectors": [
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Persistent water market price volatility under buyback policy and climate variability"
+   ],
+   "source": "Department of Agriculture, Fisheries and Forestry, including ABARES",
+   "source_domain": "agriculture.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 482,
+   "title": "2026 wine grape crush falls 19% to 1.27 million tonnes, with the red crush the smallest since 2000",
+   "summary": "Wine Australia's National Vintage Report, released on 15 July 2026, records a crush of 1.27 million tonnes, about 19% below 2025 and 25% below the ten-year average. Red grapes made up 80% of the fall, and the average price for purchased grapes slipped 6% to $570 a tonne, with warm inland whites down 12%. Wine Australia attributes the drop to seasonal pressures, including flooding in inland regions, and to wineries needing fewer tonnes as demand for red wine weakens.",
+   "url": "https://www.wineaustralia.com/news/media-releases/national-vintage-report-2026",
+   "published": "2026-07-15",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Blind Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Economic"
+   ],
+   "relevance": "The warm inland regions along the Murray and Murrumbidgee grow a large share of Australia's wine grapes, so a lasting reset in demand changes land use, water demand and jobs in the Riverland, Sunraysia and the Riverina. The release gives no crush figures for individual inland regions.",
+   "regions": [],
+   "scope": "Australia",
+   "sectors": [
+    "Viticulture and Wine"
+   ],
+   "trends": [
+    "Farm sectors re-sorting: vines out, almonds in, markets moving"
+   ],
+   "source": "Wine Australia",
+   "source_domain": "wineaustralia.com",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 486,
+   "title": "$110 million Murrumbidgee Irrigation channel lining and piping project confirmed",
+   "summary": "The NSW Government announced on 10 September 2026 that the Australian Government will fully fund a $110 million project to line ageing channels, pipe some sections and improve delivery points in the Murrumbidgee Irrigation network. The work is expected to save about 5 GL, with 4.67 GL returned to the environment, and to finish by mid-2028. It builds on earlier automation and metering upgrades in the same network.",
+   "url": "https://www.water.dcceew.nsw.gov.au/news/murrumbidgee-irrigation-upgrades-supercharge-water-savings",
+   "published": "2026-09-10",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Economic",
+    "Technological"
+   ],
+   "relevance": "This is water recovery through off-farm efficiency, which keeps entitlements in production while counting toward NSW's Basin Plan commitments. The announced figures work out at about $23.6 million for each gigalitre returned, which shows how costly this route is.",
+   "regions": [
+    "Central Murrumbidgee-Lachlan (NSW)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Irrigated Broadacre Cropping (Cotton and Rice)",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [],
+   "source": "NSW Department of Climate Change, Energy, the Environment and Water: Water",
+   "source_domain": "water.dcceew.nsw.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
    "id": 487,
    "title": "NSW releases unassigned groundwater shares in 37 water sources by tender",
    "summary": "NSW announced on 16 November 2026 that farmers and regional businesses can bid for new groundwater entitlements in 37 groundwater sources under a controlled allocation order made on 13 November. Registrations of interest close on 18 December 2026, shares go to the highest bids above a minimum price, and buyers still need separate approval to pump. Sources with little unassigned water or with commitments above half the extraction limit were left out, and part of the unassigned water is held back for future needs, including Aboriginal ownership.",
@@ -9786,6 +11076,842 @@
    "source": "NSW Department of Climate Change, Energy, the Environment and Water: Water",
    "source_domain": "water.dcceew.nsw.gov.au",
    "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 491,
+   "title": "Bureau of Meteorology launches water data hub and Water Markets Data Standards 2026",
+   "summary": "The Bureau of Meteorology announced on 2 July 2026 that new systems for Basin water market information began operating on 1 July. Organisations that make water markets decisions must now submit them through a secure water data hub, and the Bureau publishes them on dedicated water markets webpages. The Water Markets Data Standards 2026 set how information is collected and provided, and more detailed market data is due from July 2027.",
+   "url": "https://www.bom.gov.au/news-and-media/delivering-new-systems-and-standards-for-water-markets",
+   "published": "2026-07-02",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Technological",
+    "Economic"
+   ],
+   "relevance": "A single public view of market decisions across the Basin gives irrigators, brokers and regulators the same information at the same time. The ACCC says it uses Bureau data to monitor the insider trading and market manipulation rules that started on 1 July 2026.",
+   "regions": [],
+   "scope": "Whole of Basin",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Increasing adoption of remote-sensing, AI and blockchain technology in Basin water management"
+   ],
+   "source": "Bureau of Meteorology",
+   "source_domain": "bom.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 493,
+   "title": "Goulburn-Murray Water pilots AI-assisted pump monitoring at Tungamah",
+   "summary": "Goulburn-Murray Water reported on 21 October 2026 that it had piloted a condition monitoring system at its Tungamah pump station, built in-house from vibration sensors, power monitoring panels and several AI programs. In late September the system flagged critical vibration in a main pump and staff isolated it within eight minutes, fixing the fault for under $500 instead of a replacement costing more than $40,000. Staff remain responsible for decisions, and the corporation is looking at where to extend the system.",
+   "url": "https://www.g-mwater.com.au/news-updates/notices/innovative-gmw-condition-monitoring-system-provides-big-benefits.html",
+   "published": "2026-10-21",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Technological"
+   ],
+   "relevance": "Goulburn-Murray Water describes itself as Australia's largest rural water authority, and earlier, cheaper fault detection supports reliable delivery to northern Victorian irrigators and holds down the costs customers pay. It is a concrete, low-cost example of AI at work in Basin water delivery.",
+   "regions": [
+    "Murray Riverina (NSW-Victoria border)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Increasing adoption of remote-sensing, AI and blockchain technology in Basin water management"
+   ],
+   "source": "Goulburn-Murray Water",
+   "source_domain": "g-mwater.com.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 494,
+   "title": "Goulburn-Murray Water uses LiDAR drones and GPS to desilt channels during the irrigation season",
+   "summary": "In a column dated 10 November 2026, Goulburn-Murray Water said LiDAR drones and GPS now let it desilt channels accurately during the irrigation season without interrupting supply. It plans to test how drones, aerial imagery, laser mapping, AI and remotely operated survey boats, together with field staff knowledge, can guide where channel maintenance is done first. The corporation also says it is exploring wider uses of AI to support staff.",
+   "url": "https://www.g-mwater.com.au/news-updates/notices/country-news-columns/importance-of-embracing-technology-and-innovation.html",
+   "published": "2026-11-10",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Technological"
+   ],
+   "relevance": "Channel maintenance is a large cost in gravity irrigation districts, and doing it without shutdowns matters most in dry seasons when every delivery counts. The approach could transfer to other Basin irrigation networks.",
+   "regions": [
+    "Murray Riverina (NSW-Victoria border)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Increasing adoption of remote-sensing, AI and blockchain technology in Basin water management"
+   ],
+   "source": "Goulburn-Murray Water",
+   "source_domain": "g-mwater.com.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 495,
+   "title": "One Basin CRC study estimates 451 GL a year evaporates from on-farm storages in the NSW northern Basin",
+   "summary": "One Basin CRC reported on 27 October 2026 that its researchers estimate an average of 451 GL a year evaporated from on-farm storages across the NSW northern Basin between 2020 and 2025. That equals about 19% of the region's sustainable diversion limit of 2,342 GL. The next phase will assess covers, shade systems, floating solar panels and aquatic plants, including what each would save and cost for different storages.",
+   "url": "https://onebasin.com.au/can-we-stop-on-farm-water-going-up-in-the-air-crc-researchers-are-travelling-the-length-of-australia-to-find-out/",
+   "published": "2026-10-27",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Blind Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Technological",
+    "Environmental",
+    "Economic"
+   ],
+   "relevance": "The estimated loss is larger than the 265 GL shortfall now being debated in the southern Basin, yet storage evaporation is rarely part of the recovery debate. Affordable ways to cut it would stretch existing entitlements for northern irrigators.",
+   "regions": [
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Irrigated Broadacre Cropping (Cotton and Rice)"
+   ],
+   "trends": [],
+   "source": "One Basin CRC",
+   "source_domain": "onebasin.com.au",
+   "voice": "Research",
+   "tier": 1
+  },
+  {
+   "id": 496,
+   "title": "One Basin CRC drafts first part of a decarbonisation roadmap for Basin irrigation",
+   "summary": "One Basin CRC's update of 24 September 2026 says the first part of a Decarbonisation Roadmap for irrigation has been drafted, after forums in four regions finished with online sessions for Griffith and Goondiwindi. Participants said energy cost, reliability and local system design drive investment decisions, while capital cost, grid limits and infrastructure hold back uptake. The draft sets out pathways, priorities and risks, and the next stage will consider priority actions and demonstration sites.",
+   "url": "https://onebasin.com.au/decarbonising-the-basin-september-2026-update/",
+   "published": "2026-09-24",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Technological",
+    "Economic"
+   ],
+   "relevance": "Energy is a major running cost for pumped and pressurised irrigation, so a shared roadmap ties emissions cuts to farm viability. The grid constraints named by participants connect this work to the transmission debate in Basin regions.",
+   "regions": [],
+   "scope": "Whole of Basin",
+   "sectors": [
+    "Horticulture (Fruit, Vegetables and Nuts)",
+    "Irrigated Broadacre Cropping (Cotton and Rice)",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [],
+   "source": "One Basin CRC",
+   "source_domain": "onebasin.com.au",
+   "voice": "Research",
+   "tier": 1
+  },
+  {
+   "id": 497,
+   "title": "Goulburn-Murray Water completes telemetry on 82 Murray meters, with 695 more to follow",
+   "summary": "Goulburn-Murray Water said on 17 April 2026 that it had finished installing 82 telemeters along the Murray and Little Murray rivers between Echuca and Swan Hill, in trading zone 7. Meters can now be read remotely, giving real-time use records and faster detection of unauthorised take. A further program will add telemetry to 695 high-priority meters across the network.",
+   "url": "https://www.g-mwater.com.au/news-updates/notices/telemetry-upgrades-providing-big-benefits-for-gmw-customers.html",
+   "published": "2026-04-17",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Technological",
+    "Political"
+   ],
+   "relevance": "Zone 7 is a high-trade reach of the Murray, so real-time metering there improves both compliance and the accuracy of the water accounts that trading relies on. The project was funded by the Victorian and Australian governments.",
+   "regions": [
+    "Murray Riverina (NSW-Victoria border)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Increasing adoption of remote-sensing, AI and blockchain technology in Basin water management"
+   ],
+   "source": "Goulburn-Murray Water",
+   "source_domain": "g-mwater.com.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 498,
+   "title": "NSW environmental DNA monitoring tracks threatened frogs and fish to inform water sharing plans",
+   "summary": "NSW reported on 29 October 2026 that three years of environmental DNA sampling in the Cockburn River water source shows the endangered Booroolong frog has widened its range since the Tinderbox Drought. The department has funded the University of Canberra to build genetic reference sequences for 30 threatened and priority frog species, which are now public on GenBank. Fish sampling at more than 200 coastal sites is already being used to evaluate and improve water sharing plans.",
+   "url": "https://www.water.dcceew.nsw.gov.au/news/frogs-fish-dna-monitoring-transforms-wildlife-conservation-nsw",
+   "published": "2026-10-29",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Technological",
+    "Environmental"
+   ],
+   "relevance": "The Cockburn River is in the Namoi catchment of the northern Basin, and the method gives a low-cost way to check whether water sharing rules protect species that field surveys miss. It could be applied more widely to inland rivers.",
+   "regions": [
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [],
+   "source": "NSW Department of Climate Change, Energy, the Environment and Water: Water",
+   "source_domain": "water.dcceew.nsw.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 523,
+   "title": "Riverina and Murray leaders call for genuine partnership on basin water policy",
+   "summary": "RAMJO councils, irrigators and industry groups met Water Minister Murray Watt at a roundtable in Leeton and asked for an end to further buybacks and a direct role in designing local solutions. Leaders said they support environmental responsibility and want to be treated as partners, and pointed to 68 recent job losses in Deniliquin and effects on clubs, schools and confidence. The release records no commitment from the Minister.",
+   "url": "https://www.ramjo.nsw.gov.au/murray-watt-meet-leeton/",
+   "published": "2026-10-12",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Values",
+    "Political",
+    "Social"
+   ],
+   "relevance": "A direct statement of what Riverina and Murray councils value: a say in decisions and recognition of water as the base of their towns. Whether the Commonwealth takes up the offer of partnership will shape trust in the Basin Plan Review.",
+   "regions": [
+    "Central Murrumbidgee-Lachlan (NSW)",
+    "Murray Riverina (NSW-Victoria border)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Irrigated Broadacre Cropping (Cotton and Rice)"
+   ],
+   "trends": [
+    "Escalating water buyback socioeconomic backlash from Basin towns and state governments"
+   ],
+   "source": "Riverina and Murray Joint Organisation (RAMJO)",
+   "source_domain": "ramjo.nsw.gov.au",
+   "voice": "Local government and regional bodies",
+   "tier": 1
+  },
+  {
+   "id": 524,
+   "title": "RAMJO Endorses Community Advocacy Campaign to Protect Basin Communities for Future Generations",
+   "summary": "The mayors of RAMJO's 12 member councils met in Tocumwal to back a community-led campaign, developed with the Murray Darling Association, that will use short videos to tell how water recovery has affected towns, families and businesses. The board judged that technical and economic submissions to the Basin Plan Review had been made and that the human side still needed telling. Murray River Council's mayor cited Wakool as a town that has lost about half its residents.",
+   "url": "https://www.ramjo.nsw.gov.au/ramjo-endorses-community-advocacy-campaign/",
+   "published": "2026-08-23",
+   "harvested": "2026-11-24 00:00:00+00:00",
+   "valence": "Blind Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Values",
+    "Social",
+    "Political"
+   ],
+   "relevance": "Twelve Basin councils are choosing personal stories over further technical submissions to make their case. It signals that they feel the social effects of water reform are not being heard through formal channels.",
+   "regions": [
+    "Central Murrumbidgee-Lachlan (NSW)",
+    "Murray Riverina (NSW-Victoria border)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "Escalating water buyback socioeconomic backlash from Basin towns and state governments",
+    "Widening trust gap between the MDBA and Basin communities over the Basin Plan review"
+   ],
+   "source": "Riverina and Murray Joint Organisation (RAMJO)",
+   "source_domain": "ramjo.nsw.gov.au",
+   "voice": "Local government and regional bodies",
+   "tier": 1
+  },
+  {
+   "id": 535,
+   "title": "Murray-Darling Basin Authority releases the first full review of the Basin Plan",
+   "summary": "The Murray-Darling Basin Authority released its 2026 Basin Plan Review report on 9 December 2026 and gave it to Basin governments. It is the first full review since the Plan began in 2012. The report makes 46 recommendations in seven priority areas and says the next phase should move from recovering more water to making better use of the water already recovered. The Authority's page links to the full report and a summary.",
+   "url": "https://getinvolved.mdba.gov.au/2026basinplanreview",
+   "published": "2026-12-09",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+5yr",
+    "+10yr"
+   ],
+   "steep": [
+    "Political",
+    "Environmental"
+   ],
+   "relevance": "The review sets the starting point for the next Basin Plan. Its recommendations touch river rules, environmental water, compliance, First Nations involvement and climate resilience, so every water user and river community in the Basin has a stake in what governments do with it.",
+   "regions": [],
+   "scope": "Whole of Basin",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Widening trust gap between the MDBA and Basin communities over the Basin Plan review"
+   ],
+   "source": "Murray-Darling Basin Authority",
+   "source_domain": "mdba.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 536,
+   "title": "Australian Government welcomes the Basin Plan Review and says it will weigh it with other water reviews",
+   "summary": "The Minister for the Environment and Water, Murray Watt, welcomed the review and said it shows the Basin Plan is working but needs changes. The Government says it will still meet the current Plan's legislated targets through infrastructure, voluntary water purchases and community adjustment assistance, and is open-minded about how outcomes are reached under the next Plan. It will consider the recommendations alongside other water policy reviews that finish in 2026 or early 2027, then develop a long-term plan with Basin states and communities. The review drew almost 2,500 submissions.",
+   "url": "https://minister.dcceew.gov.au/watt/media-releases/government-welcomes-release-murray-darling-basin-plan-review",
+   "published": "2026-12-09",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Political"
+   ],
+   "relevance": "The Government has not yet said which recommendations it will take up, and no date is set for a long-term plan. Decisions on river rules, further water recovery and support for towns all wait on this response.",
+   "regions": [],
+   "scope": "Whole of Basin",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "Widening trust gap between the MDBA and Basin communities over the Basin Plan review"
+   ],
+   "source": "Ministers for Climate Change, Energy, the Environment and Water: media releases",
+   "source_domain": "minister.dcceew.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 539,
+   "title": "Commonwealth Environmental Water Holder calls for modern river rules and fewer barriers to delivering water",
+   "summary": "Responding to the review, the Commonwealth Environmental Water Holder said the next phase of reform should get the most from every drop of environmental water. It called for water management and river operating rules to be modernised, for physical, operational and institutional barriers to delivery to be removed, for better coordination between governments, and for flexibility to deliver, carry over or trade water as the climate changes. It reports more than 20,000 gigalitres of Commonwealth environmental water delivered since 2009, support for 11 of the Basin's 16 Ramsar wetlands, and about 4.3 million tonnes of salt flushed from the Basin since 2014.",
+   "url": "https://www.dcceew.gov.au/cewh/resources-media/news/valuing-every-drop-building-basin-plan-gains-healthier-future",
+   "published": "2026-12-09",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Action Priority",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Environmental",
+    "Political"
+   ],
+   "relevance": "The holder of the Commonwealth's environmental water is saying the limits on river health are now rules and delivery barriers more than volume. That matches the review's direction and points to practical changes river operators and landholders will be asked to make.",
+   "regions": [],
+   "scope": "Whole of Basin",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "River repair done together"
+   ],
+   "source": "Department of Climate Change, Energy, the Environment and Water, including the Commonwealth Environmental Water Holder",
+   "source_domain": "dcceew.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 540,
+   "title": "Supply projects expected to fall 265 gigalitres short, with the Authority's advice due by 31 December",
+   "summary": "Smart Water Magazine reports that the Murray-Darling Basin Authority is due to advise the Minister by 31 December 2026 on how much water finished supply projects offset and whether more recovery is needed. The projects were expected to offset 605 gigalitres a year; the Authority's draft assumes 340 gigalitres, a shortfall of 265 gigalitres a year. Of 39 measures first notified, 22 are assumed to be operating by the deadline, and 14 New South Wales and Victorian measures were withdrawn in June. More than 400 gigalitres is expected to be recovered towards the 450 gigalitre target by the end of 2026. A review of the Water Act is due in 2027.",
+   "url": "https://smartwatermagazine.com/news/smart-water-magazine/australia-will-weigh-the-first-full-review-of-the-murray-darling-basin-plan-alongside-other-water-reviews",
+   "published": "2026-12-10",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Political",
+    "Environmental",
+    "Economic"
+   ],
+   "relevance": "If the shortfall stands, the law requires it to be made up, which could mean more water recovery in the southern Basin at the same time as the review argues for moving away from buybacks.",
+   "regions": [],
+   "scope": "Whole of Basin",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Escalating water buyback socioeconomic backlash from Basin towns and state governments",
+    "Widening trust gap between the MDBA and Basin communities over the Basin Plan review"
+   ],
+   "source": "",
+   "source_domain": "",
+   "voice": "",
+   "tier": null
+  },
+  {
+   "id": 541,
+   "title": "Minister approves up to 45 gigalitres more in voluntary water purchases and a northern Basin purchase program",
+   "summary": "In its December 2026 update, the Department of Climate Change, Energy, the Environment and Water says the Minister has approved buying up to 45 gigalitres more under the Voluntary Water Purchase Program, taking the total approved to 345 gigalitres. A purchase program for the northern Basin has also been approved, with buying to start in December 2026 and opportunities named in the Queensland Condamine-Balonne, the New South Wales Barwon-Darling and the Intersecting Streams. The department has published a report on the social and economic considerations.",
+   "url": "https://www.dcceew.gov.au/water/policy/publications/restoring-our-rivers-trading-strategy",
+   "published": "2026-12-02",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Political",
+    "Economic",
+    "Social"
+   ],
+   "relevance": "This is the first purchase program for the northern Basin under the 450 gigalitre target. Towns in the Condamine-Balonne and Barwon-Darling that lost water in earlier buybacks will be watching who sells and what support follows.",
+   "regions": [
+    "Northern Basin (Queensland)",
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Irrigated Broadacre Cropping (Cotton and Rice)",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Escalating water buyback socioeconomic backlash from Basin towns and state governments"
+   ],
+   "source": "Department of Climate Change, Energy, the Environment and Water, including the Commonwealth Environmental Water Holder",
+   "source_domain": "dcceew.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 542,
+   "title": "Commonwealth opens tenders to buy water in the Lachlan, Border Rivers and Condamine-Balonne",
+   "summary": "The department's Bridging the Gap page, updated on 2 December 2026, lists three open tenders: up to 1.8 gigalitres a year of surface water in the New South Wales Lachlan (closing 24 February 2027), up to 1.48 gigalitres a year of groundwater in the Upper Condamine Alluvium Tributaries in Queensland (closing 3 March 2027), and 3.68 gigalitres a year in the New South Wales Border Rivers (closing 11 March 2027). It says a June 2026 update to New South Wales modelling factors closed the gap in the Barwon-Darling but reopened gaps of 1.8 gigalitres in the Lachlan and 1.0 gigalitre each in the NSW Murray and Lower Darling.",
+   "url": "https://www.dcceew.gov.au/node/21266/",
+   "published": "2026-12-02",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Action Priority",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Political",
+    "Economic"
+   ],
+   "relevance": "Small volumes, but they show the original 2012 limits are still not met in several valleys, and that a change in modelling can reopen a gap that communities thought was closed.",
+   "regions": [
+    "Central Murrumbidgee-Lachlan (NSW)",
+    "Northern Basin (Queensland)",
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Escalating water buyback socioeconomic backlash from Basin towns and state governments"
+   ],
+   "source": "Department of Climate Change, Energy, the Environment and Water, including the Commonwealth Environmental Water Holder",
+   "source_domain": "dcceew.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 543,
+   "title": "Bureau forecasts a hotter summer with a higher risk of heatwaves",
+   "summary": "The Bureau of Meteorology's summer forecast, issued on 26 November 2026, says summer is very likely to be warmer than usual in New South Wales and likely to be warmer in Victoria and South Australia, with more unusually hot days and warm nights and a higher risk of heatwaves. Rainfall is likely to be above average in north-eastern New South Wales and parts of south-east Queensland, with roughly even odds elsewhere in the south-east. El Niño and a positive Indian Ocean Dipole are both under way.",
+   "url": "https://www.bom.gov.au/news-and-media/the-bureau-issues-long-range-forecast-for-summer-2026",
+   "published": "2026-11-26",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Environmental"
+   ],
+   "relevance": "Heat raises water demand, evaporation from storages and the risk of algal blooms and fish deaths in slow rivers, and it puts pressure on outdoor workers, livestock and town water supplies across the Basin.",
+   "regions": [],
+   "scope": "Australia",
+   "sectors": [
+    "Dryland Grazing and Livestock",
+    "Government and Natural Resource Management",
+    "Irrigated Broadacre Cropping (Cotton and Rice)"
+   ],
+   "trends": [
+    "Growing recognition that Basin climate risk cuts both ways",
+    "Intensifying climate-driven water scarcity outlook for the Basin"
+   ],
+   "source": "Bureau of Meteorology",
+   "source_domain": "bom.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 544,
+   "title": "December outlook turns drier for parts of the south-east as a very strong El Niño nears its peak",
+   "summary": "The Bureau of Meteorology's outlook of 3 December 2026 says below-average rainfall is likely for parts of south-east Australia from December to February, and that north-east New South Wales and south-east Queensland have lost their earlier lean towards a wetter summer. Daytime temperatures are very likely to be above average almost everywhere. A strong to very strong El Niño is expected to peak in December or January, and sea surface temperatures off south-east Australia are up to 3 degrees above average. The Bureau notes that a strong El Niño does not always mean strong effects on Australian rainfall.",
+   "url": "https://www.bom.gov.au/climate/ahead/outlooks/archive/20261203-outlook.shtml",
+   "published": "2026-12-03",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Environmental"
+   ],
+   "relevance": "The outlook shifted in one week from a wetter north-east to no clear signal. Irrigators, graziers and water managers planning for summer and autumn are working with a forecast that is still moving.",
+   "regions": [],
+   "scope": "Australia",
+   "sectors": [
+    "Dryland Grazing and Livestock",
+    "Government and Natural Resource Management",
+    "Irrigated Broadacre Cropping (Cotton and Rice)"
+   ],
+   "trends": [
+    "Growing recognition that Basin climate risk cuts both ways",
+    "Intensifying climate-driven water scarcity outlook for the Basin"
+   ],
+   "source": "Bureau of Meteorology",
+   "source_domain": "bom.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 545,
+   "title": "Basin storages at 67 per cent while Victorian Murray water prices rise to $275 a megalitre",
+   "summary": "The Australian Bureau of Agricultural and Resource Economics and Sciences reports that Murray-Darling Basin storages held 14,833 gigalitres on 10 December 2026, 67 per cent of capacity and 890 gigalitres more than a year earlier. Allocation prices in the Victorian Murray below the Barmah Choke rose from $218 to $275 a megalitre in a week. Trade is closed from the Goulburn to the Murray, downstream through the Barmah Choke, and from the Murrumbidgee to the Murray.",
+   "url": "https://www.agriculture.gov.au/abares/products/weekly_update/weekly-update-261210",
+   "published": "2026-12-10",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Economic",
+    "Environmental"
+   ],
+   "relevance": "Storages are higher than last year, yet prices below the Choke jumped by a quarter in a week with three trade routes closed. Horticulture and dairy businesses that buy water each season carry that cost.",
+   "regions": [
+    "Murray Riverina (NSW-Victoria border)",
+    "Wimmera-Mallee (Victoria)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Dairy",
+    "Horticulture (Fruit, Vegetables and Nuts)",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Persistent water market price volatility under buyback policy and climate variability"
+   ],
+   "source": "Department of Agriculture, Fisheries and Forestry, including ABARES",
+   "source_domain": "agriculture.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 546,
+   "title": "Northern Basin storages at 54 per cent and Menindee Lakes below 19 per cent, while the Basin total holds at 68 per cent",
+   "summary": "The Bureau of Meteorology's drought statement of 7 December 2026 puts Murray-Darling Basin storages at 68.1 per cent at the end of November, slightly higher than a year earlier. Northern Basin storages were at 54.4 per cent, about 23 points lower than a year earlier, and Menindee Lakes were at 18.8 per cent, about 45 points lower. Streamflow in November was below average at 24 per cent of 330 Basin sites. Rainfall over the past 36 months was in the driest 10 per cent on record across southern and north-eastern Victoria and the New South Wales western slopes.",
+   "url": "https://www.bom.gov.au/climate/drought/archive/20261207.archive.shtml",
+   "published": "2026-12-07",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Blind Spot",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Environmental"
+   ],
+   "relevance": "The Basin-wide figure hides a dry north. Low water at Menindee going into a hot summer is the condition that came before earlier mass fish deaths on the lower Darling-Baaka.",
+   "regions": [
+    "Northern Basin (Queensland)",
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Intensifying climate-driven water scarcity outlook for the Basin",
+    "Recurring mass fish deaths and algal events in the Barwon-Darling/Menindee system"
+   ],
+   "source": "Bureau of Meteorology",
+   "source_domain": "bom.gov.au",
+   "voice": "Government",
+   "tier": 1
+  },
+  {
+   "id": 548,
+   "title": "Researchers find national law cannot stop a data centre draining a local water supply",
+   "summary": "A report by researchers from UNSW Sydney, the University of Melbourne and others maps how each state and territory regulates data centres. It finds Commonwealth law covers data and cyber security but little else, so decisions on siting and water sit with the states and the rules differ. In New South Wales, centres above 15 megawatts need an environmental impact statement; in Victoria they are classed as utility installations and fast-track approvals may bypass councils; in South Australia some applications need advice from SA Water. The authors call for enforceable national minimum standards, assessment of the combined effect of centres sharing a grid or water supply, especially in drought, real community input, and recognition of First Nations consultation rights.",
+   "url": "https://www.scimex.org/newsfeed/australias-data-centre-boom-exposes-gaps-in-planning-rules-new-report",
+   "published": "2026-12-07",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Blind Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Technological",
+    "Political",
+    "Environmental"
+   ],
+   "relevance": "Data centre proposals are reaching inland towns with limited water. Councils and water utilities in the Basin could face applications that existing planning rules were not written for.",
+   "regions": [],
+   "scope": "Australia",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Data centres arriving in river towns"
+   ],
+   "source": "",
+   "source_domain": "",
+   "voice": "",
+   "tier": null
+  },
+  {
+   "id": 549,
+   "title": "Leeton mayor asks council to press governments on council funding as a rate rise is considered",
+   "summary": "Leeton Shire's Mayor, Cr George Weston, will ask Council on 15 December 2026 to join the Country Mayors Association of NSW in urging the Australian and New South Wales governments to respond to a federal parliamentary report on local government funding and to set a timetable for its recommendations. Priorities include a staged increase in Financial Assistance Grants, a national audit of cost shifting, infrastructure renewal and reform of disaster recovery funding. The statement says Council is considering a special rate variation.",
+   "url": "https://www.ramjo.nsw.gov.au/ratepayers-shouldnt-carry-the-full-cost-of-a-broken-funding-system/",
+   "published": "2026-12-10",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Action Priority",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Economic",
+    "Political",
+    "Social"
+   ],
+   "relevance": "Leeton has lost rice mill jobs this year and is now weighing a rate rise. It shows how water reform, job losses and council finances can land on the same town at once.",
+   "regions": [
+    "Central Murrumbidgee-Lachlan (NSW)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "Council budgets and town water costs"
+   ],
+   "source": "Riverina and Murray Joint Organisation (RAMJO)",
+   "source_domain": "ramjo.nsw.gov.au",
+   "voice": "Local government and regional bodies",
+   "tier": 1
+  },
+  {
+   "id": 550,
+   "title": "Country mayors ask for a timetable to act on the federal report into council funding",
+   "summary": "The Country Mayors Association of NSW welcomed a federal parliamentary report on local government funding and fiscal sustainability, which makes 33 recommendations including higher Financial Assistance Grants. The association asked the Australian and State governments to respond publicly and set a clear timetable, saying regional councils need funding certainty and not another review.",
+   "url": "https://www.ramjo.nsw.gov.au/country-mayors-association-of-nsw-calls-for-action-not-another-review/",
+   "published": "2026-11-27",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Action Priority",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Economic",
+    "Political"
+   ],
+   "relevance": "Most Basin councils in New South Wales also run town water and sewerage. Their ability to keep those services going depends on the funding arrangements this report deals with.",
+   "regions": [
+    "Central Murrumbidgee-Lachlan (NSW)",
+    "Murray Riverina (NSW-Victoria border)",
+    "Northern NSW Catchments"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "Council budgets and town water costs",
+    "Trust, fairness and who decides"
+   ],
+   "source": "Riverina and Murray Joint Organisation (RAMJO)",
+   "source_domain": "ramjo.nsw.gov.au",
+   "voice": "Local government and regional bodies",
+   "tier": 1
+  },
+  {
+   "id": 551,
+   "title": "Jerilderie named the most EV-friendly small town in New South Wales",
+   "summary": "Jerilderie, Narrandera and Queanbeyan placed top in the first NSW EV Friendly Towns Awards, run by the Electric Vehicle Council and funded by the New South Wales Government. Jerilderie has six NRMA fast chargers within walking distance of its shops, bakery, visitor centre and public amenities, with more chargers at a service station.",
+   "url": "https://www.murrumbidgee.nsw.gov.au/News-notices/News/2026/Jerilderie-recognised-as-NSWs-most-EV-friendly-small-town",
+   "published": "2026-12-10",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Technological",
+    "Economic",
+    "Social"
+   ],
+   "relevance": "Small towns on long inland routes can gain passing trade as more drivers switch to electric vehicles and stop to charge. Two of the three winning towns are in the Basin.",
+   "regions": [
+    "Central Murrumbidgee-Lachlan (NSW)",
+    "Murray Riverina (NSW-Victoria border)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Regional Processing, Transport and Logistics",
+    "Tourism and Recreation"
+   ],
+   "trends": [],
+   "source": "Murrumbidgee Council",
+   "source_domain": "murrumbidgee.nsw.gov.au",
+   "voice": "Local government and regional bodies",
+   "tier": 1
+  },
+  {
+   "id": 552,
+   "title": "Southern California's largest water agency takes on most of the state's Colorado River cuts",
+   "summary": "On 8 December 2026 the board of the Metropolitan Water District of Southern California voted to take on more than 90 per cent of California's Colorado River reductions for 2027 and 2028, about 409,000 acre-feet a year. Under the Lower Basin agreement, the three states share a cut of 1.25 million acre-feet a year: Arizona 760,000, California 440,000 and Nevada 50,000. The Arizona Legislature and other agency boards still have to approve it. The seven Colorado River states failed to agree on long-term rules to replace those expiring at the end of 2026, so the US Interior Department issued two-year guidelines in August.",
+   "url": "https://smartwatermagazine.com/news/smart-water-magazine/southern-californias-metropolitan-water-district-takes-on-818000-acre-feet-of-colorado-river-cuts",
+   "published": "2026-12-11",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Political",
+    "Environmental",
+    "Economic"
+   ],
+   "relevance": "Another over-allocated river shared between states is being managed through short-term deals after a long-term agreement failed. It shows what happens when a plan expires without agreement on what replaces it.",
+   "regions": [],
+   "scope": "Global",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Water Utilities, Trading and Management"
+   ],
+   "trends": [
+    "Colorado River overallocation offers a cautionary parallel for Basin water sharing"
+   ],
+   "source": "",
+   "source_domain": "",
+   "voice": "",
+   "tier": null
+  },
+  {
+   "id": 555,
+   "title": "Energy regulator says the cost-benefit test for VNI West does not need to be redone for now",
+   "summary": "VicGrid and Transgrid told the Australian Energy Regulator on 23 September 2026 that circumstances for the VNI West transmission line had changed materially, drawing on the 2026 Integrated System Plan and updated scope, cost and timing, but argued the regulatory investment test did not need to be reapplied. On 18 November 2026 the regulator replied that the circumstances requiring the test to be reapplied had not been shown to have arisen, and that it would assess compliance when it considers a revenue decision for the project.",
+   "url": "https://www.aer.gov.au/node/90180",
+   "published": "2026-11-18",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Critical Uncertainty",
+   "horizon": [
+    "Now",
+    "+5yr"
+   ],
+   "steep": [
+    "Political",
+    "Economic",
+    "Technological"
+   ],
+   "relevance": "The project's costs and timing have changed enough for its proponents to tell the regulator, while the test that justified it stands. That feeds landholder questions about whether the line is still the best option.",
+   "regions": [
+    "Murray Riverina (NSW-Victoria border)",
+    "Wimmera-Mallee (Victoria)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management"
+   ],
+   "trends": [
+    "Cost blowouts and community pushback slowing Basin transmission build-out"
+   ],
+   "source": "",
+   "source_domain": "",
+   "voice": "",
+   "tier": null
+  },
+  {
+   "id": 556,
+   "title": "Balonne Shire reports growth while the cities slow",
+   "summary": "Balonne Shire Council says the shire is growing despite a national slowdown in property and business, pointing to new businesses, rising local property prices, new industrial and housing developments and major projects in planning.",
+   "url": "https://www.balonne.qld.gov.au/About-Council/Publications-Media/News/REGION-DEFIES-METRO-DOWNTURN",
+   "published": "2026-11-18",
+   "harvested": "2026-12-15 00:00:00+00:00",
+   "valence": "Bright Spot",
+   "horizon": [
+    "Now"
+   ],
+   "steep": [
+    "Economic",
+    "Social"
+   ],
+   "relevance": "Balonne was drought declared in mid 2026 and has lost irrigation water to earlier buybacks, so a council reporting growth is worth setting beside the harder news from the northern Basin.",
+   "regions": [
+    "Northern Basin (Queensland)"
+   ],
+   "scope": "Basin region",
+   "sectors": [
+    "Government and Natural Resource Management",
+    "Regional Processing, Transport and Logistics"
+   ],
+   "trends": [],
+   "source": "Balonne Shire Council",
+   "source_domain": "balonne.qld.gov.au",
+   "voice": "Local government and regional bodies",
    "tier": 1
   }
  ]
